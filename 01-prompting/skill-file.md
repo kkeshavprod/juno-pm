@@ -28,10 +28,9 @@ Structured markdown.Number of signals processed,number of themes.Top themes with
 ## Few-shot examples
 
 Input: 9 tickets from the last 24h. 3 report Snowflake exports dropping rows since Tuesday's release (#5101 X, #5104 Y, #5109 Z). 2 ask for dark mode. 2 say the column picker is confusing. 1 is praise. 1 is a duplicate.
-Output :
-Signal Brief · 24h · 9 signals → 3 themes · Gap: xyz missing for 3 accounts
-Escalate: Snowflake export data loss. #5101, #5104, #5109 · 3 accounts, ≥$730K ARR · Possible P0 regression from Tuesday's release. Owner: Integrations PM.
 
+Output :Signal Brief · 24h · 9 signals → 3 themes · Gap: xyz missing for 3 accounts
+Escalate: Snowflake export data loss. #5101, #5104, #5109 · 3 accounts, ≥$730K ARR · Possible P0 regression from Tuesday's release. Owner: Integrations PM.
 Export data loss: ↑ · Confidence High · Decision: hotfix or roll back?
-Column picker usability: 2 Enterprise · → · Medium · Decision: research spike?
-Dark mode: 2 SMB · → · High (low priority) · Decision: backlog or park?
+Column picker usability: 2 Enterprise · → · Medium· Decision: research spike?
+Dark mode: 2 SMB · → · High (low priority)· Decision: backlog or park?
